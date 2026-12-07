@@ -5,7 +5,7 @@ Adds **Exam Heartbeat** to the **Results** menu of every quiz. It needs [`local_
 - While learners are sitting, it opens the live dashboard.
 - After everyone has finished, it opens the exam report.
 
-**Requires `local_examheartbeat` (2026121004 or newer).** Moodle refuses to install this plugin until that plugin is present, and reports it on the plugin check screen. Install the main plugin first.
+**Requires `local_examheartbeat` (2026121016 or newer).** Moodle refuses to install this plugin until that plugin is present, and reports it on the plugin check screen. Install the main plugin first.
 
 Install at `mod/quiz/report/examheartbeat`. Author: [Nexterday](https://github.com/Nexterday). GPL v3 or later.
 
